@@ -41,7 +41,7 @@ If you want to connect with me, feel free to hit me up on the fediverse at [@kev
 - [zammad/zammad](https://github.com/zammad/zammad) - Zammad is a web based open source helpdesk/customer support system.
 - [jocmp/capyreader](https://github.com/jocmp/capyreader) - A smallish Android RSS reader
 - [pachli/pachli-android](https://github.com/pachli/pachli-android) - The Pachli Android app
-- [gram-lang/gram](https://github.com/gram-lang/gram) - [MIRROR] Official mirror of the Gram markup language. Main repo &amp; contributions: https://git.gram-lang.org/gram-lang/gram
+- [gram-lang/gram](https://github.com/gram-lang/gram) - [MIRROR] Plain-text recipe DSL (GPL-3.0) compiling .gram files to deterministic JSON (CLI, LSP, VS Code). Main repo &amp; contributions: https://git.gram-lang.org/gram-lang/gram
 - [hampusborgos/country-flags](https://github.com/hampusborgos/country-flags) - SVG and PNG renders of all countries&#39; flags.
 - [hfg-gmuend/openmoji](https://github.com/hfg-gmuend/openmoji) - Open source emojis for designers, developers and everyone else!
 - [RazorfinOS-org/Razorfin](https://github.com/RazorfinOS-org/Razorfin) - Bazzite with Cosmic Desktop
