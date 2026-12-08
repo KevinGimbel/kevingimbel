@@ -13,7 +13,6 @@ If you want to connect with me, feel free to hit me up on the fediverse at [@kev
 
 🧑‍💻 **Blog:**
 
-- [Weeknotes 2026-45: Neocities](https://kevingimbel.de/blog/weeknotes-2026-45-neocities)
 - [Redirect link page template for Kirby](https://kevingimbel.de/blog/redirect-link-page-template-for-kirby)
 - [New photos: Mushrooms!](https://kevingimbel.de/blog/new-photos-mushrooms)
 - [Enhancing Kirby with KirbyTags](https://kevingimbel.de/blog/enhancing-kirby-with-kirbytags)
@@ -23,13 +22,14 @@ If you want to connect with me, feel free to hit me up on the fediverse at [@kev
 - [Breaking my streak ⛓️‍💥](https://kevingimbel.de/blog/breaking-my-streak)
 - [New analog pictures!](https://kevingimbel.de/blog/new-analog-pictures-2025)
 - [fetch, parse, save - using Nushell scripting for data transformation](https://kevingimbel.de/blog/fetch-parse-save-using-nushell-scripting-for-data-transformation)
+- [A Random List of Silly Things I Love](https://kevingimbel.de/blog/a-random-list-of-silly-things-i-love)
 
 ## 🔭 Latest releases I've contributed to
 
+- [KevinGimbel/kirby-redirect](https://github.com/KevinGimbel/kirby-redirect) ([2.0.0](https://github.com/KevinGimbel/kirby-redirect/releases/tag/2.0.0)) - A Kirby plugin for redirect page management ✨
 - [j178/prek](https://github.com/j178/prek) ([v0.6.1](https://github.com/j178/prek/releases/tag/v0.6.1)) - ⚡ A fast Git hook manager written in Rust, designed as a drop-in alternative to pre-commit, reimagined.
 - [kcp-dev/kcp-operator](https://github.com/kcp-dev/kcp-operator) ([v0.11.0](https://github.com/kcp-dev/kcp-operator/releases/tag/v0.11.0)) - A Kubernetes operator to deploy and manage kcp instances.
 - [perses/helm-charts](https://github.com/perses/helm-charts) ([perses-0.24.1](https://github.com/perses/helm-charts/releases/tag/perses-0.24.1)) - Perses helm chart
-- [KevinGimbel/kirby-redirect](https://github.com/KevinGimbel/kirby-redirect) ([1.0.0](https://github.com/KevinGimbel/kirby-redirect/releases/tag/1.0.0)) - A Kirby plugin for redirect page management ✨
 - [KevinGimbel/mktoc](https://github.com/KevinGimbel/mktoc) ([v5.1.1](https://github.com/KevinGimbel/mktoc/releases/tag/v5.1.1)) - 🦀 Markdown Table of Content generator
 - [cashapp/hermit-packages](https://github.com/cashapp/hermit-packages) ([index](https://github.com/cashapp/hermit-packages/releases/tag/index)) - Hermit manages isolated, self-bootstrapping sets of tools in software projects.
 
