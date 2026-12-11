@@ -13,6 +13,7 @@ If you want to connect with me, feel free to hit me up on the fediverse at [@kev
 
 🧑‍💻 **Blog:**
 
+- [The Game Awards 2026 Highlights](https://kevingimbel.de/blog/the-game-awards-2026-highlights)
 - [Redirect link page template for Kirby](https://kevingimbel.de/blog/redirect-link-page-template-for-kirby)
 - [New photos: Mushrooms!](https://kevingimbel.de/blog/new-photos-mushrooms)
 - [Enhancing Kirby with KirbyTags](https://kevingimbel.de/blog/enhancing-kirby-with-kirbytags)
@@ -22,7 +23,6 @@ If you want to connect with me, feel free to hit me up on the fediverse at [@kev
 - [Breaking my streak ⛓️‍💥](https://kevingimbel.de/blog/breaking-my-streak)
 - [New analog pictures!](https://kevingimbel.de/blog/new-analog-pictures-2025)
 - [fetch, parse, save - using Nushell scripting for data transformation](https://kevingimbel.de/blog/fetch-parse-save-using-nushell-scripting-for-data-transformation)
-- [A Random List of Silly Things I Love](https://kevingimbel.de/blog/a-random-list-of-silly-things-i-love)
 
 ## 🔭 Latest releases I've contributed to
 
