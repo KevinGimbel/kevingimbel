@@ -31,7 +31,6 @@ If you want to connect with me, feel free to hit me up on the fediverse at [@kev
 - [KevinGimbel/kirby-redirect](https://github.com/KevinGimbel/kirby-redirect) ([2.0.0](https://github.com/KevinGimbel/kirby-redirect/releases/tag/2.0.0)) - A Kirby plugin for redirect page management ✨
 - [j178/prek](https://github.com/j178/prek) ([v0.6.1](https://github.com/j178/prek/releases/tag/v0.6.1)) - ⚡ A fast Git hook manager written in Rust, designed as a drop-in alternative to pre-commit, reimagined.
 - [KevinGimbel/mktoc](https://github.com/KevinGimbel/mktoc) ([v5.1.1](https://github.com/KevinGimbel/mktoc/releases/tag/v5.1.1)) - 🦀 Markdown Table of Content generator
-- [cashapp/hermit-packages](https://github.com/cashapp/hermit-packages) ([index](https://github.com/cashapp/hermit-packages/releases/tag/index)) - Hermit manages isolated, self-bootstrapping sets of tools in software projects.
 
 ## ⭐ Recent Stars
 
